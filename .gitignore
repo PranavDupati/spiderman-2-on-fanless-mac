@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.save
+*.mdmp
+*.exe
+*.dll
+*.dxil
+*.so
+*.dmg
+*.zip
+*.m3tune-off
+*.sm2fix-off
+user.reg
+cxbottle.conf
